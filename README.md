@@ -31,3 +31,8 @@
 | **Amazfit T-Rex 3 Pro (44 mm)** | 466×466 | <img src="images/qr-466x466.png" alt="QR 466x466" width="180" /> | [Dominance-466x466.zpk](https://raw.githubusercontent.com/maksonic/dominance/master/zpk/Dominance-466x466.zpk) |
 | **Amazfit T-Rex 3 Pro (48 mm)**<br>**Amazfit T-Rex 3**<br>**Amazfit Balance 2** | 480×480 | <img src="images/qr-480x480-zps.png" alt="QR 480x480 ZPS" width="180" /> | [Dominance-480x480-zps.zpk](https://raw.githubusercontent.com/maksonic/dominance/master/zpk/Dominance-480x480-zps.zpk) |
 | **Amazfit Balance** | 480×480 | <img src="images/qr-480x480-balance.png" alt="QR 480x480 Balance" width="180" /> | [Dominance-480x480-balance.zpk](https://raw.githubusercontent.com/maksonic/dominance/master/zpk/Dominance-480x480-balance.zpk) |
+
+## Лицензия
+
+Распространяется под лицензией [MIT](LICENSE).
+
